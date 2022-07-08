@@ -1,1 +1,0 @@
-Broken Door Chess Engine
